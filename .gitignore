@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.DS_Store
+
+# Streamlit cache
+.streamlit/secrets.toml
+**/.streamlit/cache/
+**/.cache/
+
+# OS / IDE
+Thumbs.db
+.vscode/
+.idea/
